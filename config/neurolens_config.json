@@ -1,0 +1,89 @@
+{
+  "vision": {
+    "camera_index": 0,
+    "frame_width": 640,
+    "frame_height": 480,
+    "fps": 30,
+    "blink_threshold": 0.23,
+    "fixation_threshold": 25,
+    "fixation_duration_threshold": 0.1
+  },
+  "assessment": {
+    "duration_seconds": 60,
+    "min_data_points": 30,
+    "update_interval_frames": 10,
+    "countdown_seconds": 3
+  },
+  "features": {
+    "blink_rate_max": 60,
+    "stability_normalization": 1000,
+    "attention_score_max": 1.0,
+    "microsaccade_min_velocity": 10,
+    "microsaccade_max_velocity": 100,
+    "microsaccade_max_displacement": 20
+  },
+  "models": {
+    "models_directory": "models",
+    "dataset_directory": "dataset",
+    "use_fallback_inference": true,
+    "confidence_threshold": 0.5
+  },
+  "ui": {
+    "theme": "light",
+    "show_debug_info": false,
+    "auto_redirect_delay": 2,
+    "progress_update_interval": 0.5
+  },
+  "risk": {
+    "low_threshold": 30,
+    "high_threshold": 70,
+    "normal_ranges": {
+      "blink_rate": {
+        "min": 10,
+        "max": 20,
+        "optimal": 15
+      },
+      "avg_fixation_duration": {
+        "min": 0.2,
+        "max": 0.4,
+        "optimal": 0.3
+      },
+      "fixation_stability": {
+        "min": 0.6,
+        "max": 1.0,
+        "optimal": 0.8
+      },
+      "saccade_velocity_mean": {
+        "min": 30,
+        "max": 70,
+        "optimal": 50
+      },
+      "saccade_velocity_std": {
+        "min": 10,
+        "max": 30,
+        "optimal": 20
+      },
+      "gaze_drift_variance": {
+        "min": 200,
+        "max": 800,
+        "optimal": 500
+      },
+      "attention_variance": {
+        "min": 2000,
+        "max": 4000,
+        "optimal": 3000
+      },
+      "microsaccade_rate": {
+        "min": 1.5,
+        "max": 2.5,
+        "optimal": 2.0
+      }
+    }
+  },
+  "logging": {
+    "level": "INFO",
+    "log_file": "logs/neurolens.log",
+    "max_log_size_mb": 10,
+    "backup_count": 5
+  }
+}
