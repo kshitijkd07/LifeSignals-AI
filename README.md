@@ -1,9 +1,5 @@
 # NeuroLens - AI-Driven Oculomotor Intelligence System
 
-[![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Streamlit](https://img.shields.io/badge/Streamlit-1.28+-red.svg)](https://streamlit.io/)
-
 ## 🧠 Overview
 
 NeuroLens is a comprehensive AI-driven system for early neurological screening using oculomotor (eye-movement) digital biomarkers captured from a standard webcam during a 60-second assessment session. The system combines advanced computer vision, machine learning, and clinical insights to provide non-invasive neurological health screening.
@@ -387,10 +383,6 @@ We welcome contributions to improve NeuroLens:
 3. **Code Contributions**: Submit pull requests with enhancements
 4. **Documentation**: Help improve documentation and examples
 5. **Testing**: Contribute test cases and validation data
-
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
 
 ## 🙏 Acknowledgments
 
